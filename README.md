@@ -81,45 +81,90 @@ Everything profiled for Bloomberg Government (BGOV) is published on APIs.io rath
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### Security (1)
+#### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Bloomberg Government Bgov Domain Security](https://apis.io/security/bloomberg-government-bgov/bloomberg-government-bgov-domain-security/)
+- [Bloomberg Government (BGOV) Domain Security](https://apis.io/security/bloomberg-government-bgov/bloomberg-government-bgov-domain-security/)
+- [Bloomberg Government (BGOV) Vulnerability Disclosure](https://apis.io/security/bloomberg-government-bgov/bloomberg-government-bgov-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Bloomberg Government Bgov Plans Pricing](https://apis.io/plans/bloomberg-government-bgov/bloomberg-government-bgov-plans-pricing/)
+- [Bloomberg Government (BGOV) Plans Pricing](https://apis.io/plans/bloomberg-government-bgov/bloomberg-government-bgov-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Bloomberg Government Bgov Rate Limits](https://apis.io/rate-limits/bloomberg-government-bgov/bloomberg-government-bgov-rate-limits/)
+- [Bloomberg Government (BGOV) Rate Limits](https://apis.io/rate-limits/bloomberg-government-bgov/bloomberg-government-bgov-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Bloomberg Government Bgov Finops](https://apis.io/finops/bloomberg-government-bgov/bloomberg-government-bgov-finops/)
+- [Bloomberg Government (BGOV) Finops](https://apis.io/finops/bloomberg-government-bgov/bloomberg-government-bgov-finops/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Documentation](https://about.bgov.com/)
+- [Website](https://about.bgov.com/)
+- [Pricing](https://about.bgov.com/request-pricing/)
 - [Support](https://about.bgov.com/contact/)
 - [Blog](https://about.bgov.com/insights/)
+- [Security](https://www.bloomberg.com/responsible-disclosure)
 - [Terms of service](https://www.bloomberg.com/notices/tos/)
 - [Privacy policy](https://www.bloomberg.com/privacy/)
 
 ## API Evangelist rating
 
-**Unrated** — no public website could be reached for this company, so there was almost nothing to measure and nothing a reader could check.
+**Kin Score 22.8** — emerging · rubric 0.30.0 · scored 2026-12-05
 
-This is not a score of zero. No rating is published for this company. If that is wrong because something public exists that we missed, say so on this repository or email [info@apievangelist.com](mailto:info@apievangelist.com) and it will be re-run — free, and no justification needed.
+| Facet | Score |
+|---|---|
+| Discoverability | 67.9 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 16.7 |
+| Developer ergonomics | 26.2 |
+| Access clarity | 34.0 |
+
+**Agent readiness 14.7** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | derived (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 25.5** — Government & Public Sector
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/bloomberg-government-bgov/](https://apis.io/providers/bloomberg-government-bgov/).
 
 ## How this profile is made
 
